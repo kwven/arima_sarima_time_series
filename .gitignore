@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Outputs
+outputs/
+reports/figures/*.png
+reports/tables/*.csv
+
+# OS
+.DS_Store
+Thumbs.db

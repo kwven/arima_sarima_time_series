@@ -1,0 +1,6 @@
+step,rows_before,rows_after,rows_removed
+drop_missing_InvoiceDate,541909,541909,0
+drop_duplicates,541909,536641,5268
+drop_missing_Quantity_or_UnitPrice,536641,536641,0
+remove_cancellations_InvoiceNo_C,536641,527390,9251
+keep_only_positive_Quantity_and_UnitPrice,527390,524878,2512
